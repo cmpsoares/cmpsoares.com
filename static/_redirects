@@ -16,3 +16,8 @@
 /blog/2024-11-14_rca-showdown-sre-vs-itil-itsm/*  https://tech.teksoma.com/insights/rca-showdown-sre-vs-itil-itsm  301!
 
 /blog/*  https://tech.teksoma.com/insights  301!
+
+# Explicit HTML variants of verified legacy pages. Force the redirect over the generated file.
+/pricing/index.html  /pricing/  301!
+/service/index.html  /service/  301!
+/tags/automation/index.html  /tags/automation/  301!
